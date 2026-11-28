@@ -1,6 +1,6 @@
 # Estación de monitoreo - Unidad 4
 
-Alumnos:
+Alumnos:\
 - Medina González Cristian Roberto - 23170234      10-11 hrs
 - Villalba Rodríguez Kevin Eliazar - 23170369      10-11 hrs
 - Leon Fernandez Alexis Javier     - 23171137      8-9   hrs
