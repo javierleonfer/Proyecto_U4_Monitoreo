@@ -1,0 +1,74 @@
+[
+  {
+    "prueba": "Espera",
+    "esperado": "Gris sobre negro en fila 3",
+    "obtenido": "Esperando memoria USB...; atributo 7",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Unidad sin perfil",
+    "esperado": "Ignorar y seguir esperando",
+    "obtenido": "Esperando memoria USB...",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Deteccion automatica",
+    "esperado": "Cian; sin tecla",
+    "obtenido": "USB detectada: Tanque_A; atributo 3",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Lectura visible",
+    "esperado": "Blanco sobre azul",
+    "obtenido": "Leyendo archivo...; atributo 31",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Lecturas y CSV",
+    "esperado": "Cinco valores en orden; verde; mismo renglon",
+    "obtenido": "Cinco textos y filas coinciden; atributo 10",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Una sesion por conexion",
+    "esperado": "No repetir ni reescribir",
+    "obtenido": "Estado y fecha del archivo sin cambios durante 2 s",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Retiro",
+    "esperado": "Volver a esperar",
+    "obtenido": "Esperando memoria USB...",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Reconexion modificada",
+    "esperado": "Procesar 31.7 sin recompilar",
+    "obtenido": "31.7; resultado anterior reemplazado",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Entrada ausente",
+    "esperado": "Error rojo hasta retiro",
+    "obtenido": "Error al abrir lecturas.csv; atributo 12",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "CSV invalido",
+    "esperado": "Error y resultado anterior intacto",
+    "obtenido": "Rechazado; archivo anterior conservado",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "CSV excesivo",
+    "esperado": "Rechazar; no truncar",
+    "obtenido": "8193 bytes rechazados; resultado anterior intacto",
+    "medio": "Unidad local SUBST; no USB fisica"
+  },
+  {
+    "prueba": "Escritura bloqueada",
+    "esperado": "Error rojo y resultado anterior intacto",
+    "obtenido": "Error comprobado con directorio resultados.tmp",
+    "medio": "Unidad local SUBST; no USB fisica"
+  }
+]

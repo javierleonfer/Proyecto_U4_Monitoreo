@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-11-27",
+  "arquitectura": "x86 de 32 bits",
+  "programa_principal": "MASM",
+  "validacion": "C, __stdcall",
+  "pruebas_C": 33,
+  "pruebas_integracion_local": 12,
+  "fuentes": {
+    "Proyecto\\monitoreo.asm": "edc9b1a1f6c8f71e7f4e57bddbca1753dd0842831be5b30c190544ce81fb74a2",
+    "Proyecto\\validacion.c": "3bb4ddcc0dab9133f40178453fc7d34e9c343c610d3a11738fc421ee3ce734f6"
+  },
+  "publicacion_GitHub": "Pendiente; no se ha creado ni publicado un repositorio"
+}

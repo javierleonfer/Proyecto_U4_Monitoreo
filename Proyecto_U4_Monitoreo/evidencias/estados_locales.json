@@ -1,0 +1,182 @@
+[
+  {
+    "texto": "",
+    "color": 7,
+    "tiempo": 2998957.718
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998958.875
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998962.968
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998964.468
+  },
+  {
+    "texto": "Lectura 1: 24.6 C",
+    "color": 10,
+    "tiempo": 2998966.015
+  },
+  {
+    "texto": "Lectura 2: 24.8 C",
+    "color": 10,
+    "tiempo": 2998966.062
+  },
+  {
+    "texto": "Lectura 3: 25.1 C",
+    "color": 10,
+    "tiempo": 2998966.14
+  },
+  {
+    "texto": "",
+    "color": 10,
+    "tiempo": 2998966.187
+  },
+  {
+    "texto": "Lectura 4: 25.4 C",
+    "color": 10,
+    "tiempo": 2998966.203
+  },
+  {
+    "texto": "Lectura 5: 25.0 C",
+    "color": 10,
+    "tiempo": 2998966.25
+  },
+  {
+    "texto": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "tiempo": 2998966.328
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998969.156
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998970.406
+  },
+  {
+    "texto": "",
+    "color": 31,
+    "tiempo": 2998971.921
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998971.937
+  },
+  {
+    "texto": "Lectura 1: 31.7 C",
+    "color": 10,
+    "tiempo": 2998973.468
+  },
+  {
+    "texto": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "tiempo": 2998973.531
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998974.359
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998975.578
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998977.078
+  },
+  {
+    "texto": "",
+    "color": 12,
+    "tiempo": 2998978.593
+  },
+  {
+    "texto": "Error al abrir lecturas.csv",
+    "color": 12,
+    "tiempo": 2998978.609
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998980.14
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998981.687
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998983.234
+  },
+  {
+    "texto": "Error: CSV invalido, vacio o con mas de 128 lecturas.",
+    "color": 12,
+    "tiempo": 2998984.765
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998985.64
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998986.796
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998988.328
+  },
+  {
+    "texto": "Error al leer lecturas.csv o archivo mayor de 8192 bytes.",
+    "color": 12,
+    "tiempo": 2998989.859
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998990.703
+  },
+  {
+    "texto": "USB detectada: Tanque_A",
+    "color": 3,
+    "tiempo": 2998991.875
+  },
+  {
+    "texto": "Leyendo archivo...",
+    "color": 31,
+    "tiempo": 2998993.39
+  },
+  {
+    "texto": "Lectura 1: 24.6 C",
+    "color": 10,
+    "tiempo": 2998994.906
+  },
+  {
+    "texto": "Error al escribir resultados.csv",
+    "color": 12,
+    "tiempo": 2998994.984
+  },
+  {
+    "texto": "Esperando memoria USB...",
+    "color": 7,
+    "tiempo": 2998995.812
+  }
+]

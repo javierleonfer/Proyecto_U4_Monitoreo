@@ -1,0 +1,34 @@
+01 | Perfil normal | OK
+02 | Intervalo minimo | OK
+03 | Intervalo maximo | OK
+04 | Cero rechazado | OK
+05 | Intervalo excesivo | OK
+06 | Overflow rechazado | OK
+07 | Intervalo vacio | OK
+08 | Intervalo no numerico | OK
+09 | Sitio vacio | OK
+10 | Sitio con solo espacios | OK
+11 | Coma rechazada en sitio | OK
+12 | Sitio largo rechazado | OK
+13 | CSV normal y orden | OK
+14 | Textos conservados | OK
+15 | Sin salto final | OK
+16 | BOM UTF-8 | OK
+17 | Espacios y filas vacias | OK
+18 | Archivo vacio | OK
+19 | Solo encabezado | OK
+20 | Encabezado incorrecto | OK
+21 | Columna adicional | OK
+22 | Texto invalido | OK
+23 | Punto sin fraccion | OK
+24 | Sin parte entera | OK
+25 | Decimal muy largo | OK
+26 | Signo sin numero | OK
+27 | Doble punto | OK
+28 | Valor malo al final | OK
+29 | 128 filas permitidas | OK
+30 | 129 filas rechazadas | OK
+31 | Capacidad limitada | OK
+32 | Mas de 8192 bytes | OK
+33 | Longitud real sin terminador | OK
+TOTAL: 33; FALLOS: 0

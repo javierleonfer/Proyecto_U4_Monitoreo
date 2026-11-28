@@ -1,0 +1,462 @@
+[
+  {
+    "segundos": 0.0,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 25.531,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 27.031,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 28.547,
+    "estado": "Lectura 1: 24.6 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 30.547,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 32.562,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 34.562,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 36.562,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 38.625,
+    "estado": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 162.109,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 189.203,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 190.734,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 192.234,
+    "estado": "Lectura 1: 24.6 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 194.265,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 196.25,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 198.281,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 200.297,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 202.375,
+    "estado": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 208.015,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 220.015,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 221.531,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 223.031,
+    "estado": "Lectura 1: 24.6 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 225.047,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 227.047,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 229.047,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 231.078,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 233.156,
+    "estado": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 261.89,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 276.718,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 278.218,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 279.734,
+    "estado": "Lectura 1: 24.6 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 281.734,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 283.734,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 285.75,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 287.765,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 289.843,
+    "estado": "Error al escribir resultados.csv",
+    "color": 12,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:"
+  },
+  {
+    "segundos": 289.843,
+    "estado": "Error al escribir resultados.csv",
+    "color": 12,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 486.343,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 531.312,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 532.828,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 534.359,
+    "estado": "Lectura 1: 31.7 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 536.343,
+    "estado": "",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 536.374,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 538.359,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 540.374,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 542.39,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 544.484,
+    "estado": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 628.89,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 648.296,
+    "estado": "",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 648.328,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 649.812,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 651.312,
+    "estado": "Lectura 1: 31.7 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 653.343,
+    "estado": "Lectura 2: 24.8 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 655.328,
+    "estado": "Lectura 3: 25.1 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 657.359,
+    "estado": "Lectura 4: 25.4 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 659.359,
+    "estado": "Lectura 5: 25.0 C",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 661.406,
+    "estado": "Proceso terminado. Puede retirar la USB.",
+    "color": 10,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 765.765,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 783.656,
+    "estado": "USB detectada: Tanque_A",
+    "color": 3,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 785.156,
+    "estado": "Leyendo archivo...",
+    "color": 31,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 786.671,
+    "estado": "Error al abrir lecturas.csv",
+    "color": 12,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  },
+  {
+    "segundos": 869.484,
+    "estado": "Esperando memoria USB...",
+    "color": 7,
+    "captura": null,
+    "medio": "USB fisica KINGSTON, D:",
+    "segmento": 289
+  }
+]
